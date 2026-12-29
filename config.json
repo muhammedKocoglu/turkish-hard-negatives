@@ -1,0 +1,13 @@
+{
+  "seeds": [42, 123, 2026],
+  "epochs": 3,
+  "batch": 16,
+  "accumulate": 1,
+  "max_length": 256,
+  "lr": 0.00002,
+  "rank": 8,
+  "alpha": 16,
+  "temperature": 0.05,
+  "similarity_limit": 0.90,
+  "margin": 0.03
+}
